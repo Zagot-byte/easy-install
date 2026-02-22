@@ -1,0 +1,7 @@
+wine
+wine-gecko
+wine-mono
+winetricks
+proton-ge-custom-bin
+lib32-* 
+flatpak 

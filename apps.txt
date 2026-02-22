@@ -1,0 +1,16 @@
+brave-bin   (AUR)
+audacity
+eog
+feh
+gvim
+mousepad
+libreoffice-still
+btop
+tmux
+lf
+tree
+7zip
+zip
+unzip
+cmatrix
+figlet

@@ -1,0 +1,13 @@
+git
+git-lfs
+nodejs
+npm
+nvm
+jdk21-openjdk
+python-pip
+python-pygame
+opencv
+openmp
+debuginfod
+python3.11
+visual-studio-code-bin

@@ -1,0 +1,6 @@
+nginx
+openvpn
+reflector
+net-tools
+lsof
+aria2

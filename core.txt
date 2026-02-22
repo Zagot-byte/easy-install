@@ -1,0 +1,10 @@
+base
+base-devel
+linux
+linux-headers
+linux-firmware
+grub
+efibootmgr
+nano
+less
+man-db

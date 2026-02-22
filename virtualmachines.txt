@@ -1,0 +1,9 @@
+qemu-desktop
+libvirt
+virt-manager
+virt-viewer
+vde2
+virtualbox
+docker
+docker-compose
+

@@ -1,0 +1,15 @@
+nvidia-open-dkms
+nvidia-utils
+nvidia-settings
+nvidia-prime
+lib32-freetype2
+lib32-libxcomposite
+lib32-libxcursor
+lib32-libxdamage
+lib32-libxinerama
+lib32-libxrandr
+lib32-libxrender
+vulkan-tools
+libva-nvidia-driver
+libva-utils
+cuda
